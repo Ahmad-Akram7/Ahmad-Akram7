@@ -7,10 +7,10 @@ I build and document small tools that help me investigate engineering problems, 
 ## Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/Ahmad-Akram7/Graphix/pull/3) in [Ahmad-Akram7/Graphix](https://github.com/Ahmad-Akram7/Graphix)
-2. 💪 Opened PR [#3](https://github.com/Ahmad-Akram7/Graphix/pull/3) in [Ahmad-Akram7/Graphix](https://github.com/Ahmad-Akram7/Graphix)
-3. 💪 Opened PR [#6](https://github.com/Ahmad-Akram7/Ahmad-Akram7/pull/6) in [Ahmad-Akram7/Ahmad-Akram7](https://github.com/Ahmad-Akram7/Ahmad-Akram7)
-4. 💪 Opened PR [#1](https://github.com/Ahmad-Akram7/GhostRecon/pull/1) in [Ahmad-Akram7/GhostRecon](https://github.com/Ahmad-Akram7/GhostRecon)
+1. 🎉 Merged PR [#1](https://github.com/Ahmad-Akram7/cmri-pakistan/pull/1) in [Ahmad-Akram7/cmri-pakistan](https://github.com/Ahmad-Akram7/cmri-pakistan)
+2. 💪 Opened PR [#1](https://github.com/Ahmad-Akram7/cmri-pakistan/pull/1) in [Ahmad-Akram7/cmri-pakistan](https://github.com/Ahmad-Akram7/cmri-pakistan)
+3. 🎉 Merged PR [#3](https://github.com/Ahmad-Akram7/Graphix/pull/3) in [Ahmad-Akram7/Graphix](https://github.com/Ahmad-Akram7/Graphix)
+4. 💪 Opened PR [#3](https://github.com/Ahmad-Akram7/Graphix/pull/3) in [Ahmad-Akram7/Graphix](https://github.com/Ahmad-Akram7/Graphix)
 5. 🎉 Merged PR [#1](https://github.com/Ahmad-Akram7/Simulink-Soil-Classification/pull/1) in [Ahmad-Akram7/Simulink-Soil-Classification](https://github.com/Ahmad-Akram7/Simulink-Soil-Classification)
 6. 🎉 Merged PR [#1](https://github.com/Ahmad-Akram7/concrete-mix-design-simulink/pull/1) in [Ahmad-Akram7/concrete-mix-design-simulink](https://github.com/Ahmad-Akram7/concrete-mix-design-simulink)
 7. 💪 Opened PR [#1](https://github.com/Ahmad-Akram7/Simulink-Soil-Classification/pull/1) in [Ahmad-Akram7/Simulink-Soil-Classification](https://github.com/Ahmad-Akram7/Simulink-Soil-Classification)
