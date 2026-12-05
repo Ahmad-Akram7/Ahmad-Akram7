@@ -7,16 +7,16 @@ I build and document small tools that help me investigate engineering problems, 
 ## Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Ahmad-Akram7/cmri-pakistan/pull/1) in [Ahmad-Akram7/cmri-pakistan](https://github.com/Ahmad-Akram7/cmri-pakistan)
-2. 💪 Opened PR [#1](https://github.com/Ahmad-Akram7/cmri-pakistan/pull/1) in [Ahmad-Akram7/cmri-pakistan](https://github.com/Ahmad-Akram7/cmri-pakistan)
-3. 🎉 Merged PR [#3](https://github.com/Ahmad-Akram7/Graphix/pull/3) in [Ahmad-Akram7/Graphix](https://github.com/Ahmad-Akram7/Graphix)
-4. 💪 Opened PR [#3](https://github.com/Ahmad-Akram7/Graphix/pull/3) in [Ahmad-Akram7/Graphix](https://github.com/Ahmad-Akram7/Graphix)
-5. 🎉 Merged PR [#1](https://github.com/Ahmad-Akram7/Simulink-Soil-Classification/pull/1) in [Ahmad-Akram7/Simulink-Soil-Classification](https://github.com/Ahmad-Akram7/Simulink-Soil-Classification)
-6. 🎉 Merged PR [#1](https://github.com/Ahmad-Akram7/concrete-mix-design-simulink/pull/1) in [Ahmad-Akram7/concrete-mix-design-simulink](https://github.com/Ahmad-Akram7/concrete-mix-design-simulink)
-7. 💪 Opened PR [#1](https://github.com/Ahmad-Akram7/Simulink-Soil-Classification/pull/1) in [Ahmad-Akram7/Simulink-Soil-Classification](https://github.com/Ahmad-Akram7/Simulink-Soil-Classification)
-8. 💪 Opened PR [#1](https://github.com/Ahmad-Akram7/concrete-mix-design-simulink/pull/1) in [Ahmad-Akram7/concrete-mix-design-simulink](https://github.com/Ahmad-Akram7/concrete-mix-design-simulink)
-9. 🎉 Merged PR [#4](https://github.com/Ahmad-Akram7/discord-moderation-bot/pull/4) in [Ahmad-Akram7/discord-moderation-bot](https://github.com/Ahmad-Akram7/discord-moderation-bot)
-10. 💪 Opened PR [#4](https://github.com/Ahmad-Akram7/discord-moderation-bot/pull/4) in [Ahmad-Akram7/discord-moderation-bot](https://github.com/Ahmad-Akram7/discord-moderation-bot)
+1. 🎉 Merged PR [#20](https://github.com/Ahmad-Akram7/lendlog/pull/20) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+2. 💪 Opened PR [#20](https://github.com/Ahmad-Akram7/lendlog/pull/20) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+3. 🎉 Merged PR [#19](https://github.com/Ahmad-Akram7/lendlog/pull/19) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+4. 💪 Opened PR [#19](https://github.com/Ahmad-Akram7/lendlog/pull/19) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+5. 🎉 Merged PR [#18](https://github.com/Ahmad-Akram7/lendlog/pull/18) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+6. 💪 Opened PR [#18](https://github.com/Ahmad-Akram7/lendlog/pull/18) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+7. 🎉 Merged PR [#17](https://github.com/Ahmad-Akram7/lendlog/pull/17) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+8. 💪 Opened PR [#17](https://github.com/Ahmad-Akram7/lendlog/pull/17) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+9. 🎉 Merged PR [#16](https://github.com/Ahmad-Akram7/lendlog/pull/16) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+10. 💪 Opened PR [#16](https://github.com/Ahmad-Akram7/lendlog/pull/16) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
 <!--END_SECTION:activity-->
 
 ## Areas I work in
