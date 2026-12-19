@@ -7,16 +7,16 @@ I build and document small tools that help me investigate engineering problems, 
 ## Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#23](https://github.com/Ahmad-Akram7/lendlog/pull/23) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
-2. 💪 Opened PR [#23](https://github.com/Ahmad-Akram7/lendlog/pull/23) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
-3. 🎉 Merged PR [#22](https://github.com/Ahmad-Akram7/lendlog/pull/22) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
-4. 🚀 Published release [TodoVisor 2.15](https://github.com/Ahmad-Akram7/todovisor/releases/tag/v2.15) in [Ahmad-Akram7/todovisor](https://github.com/Ahmad-Akram7/todovisor)
-5. 💪 Opened PR [#22](https://github.com/Ahmad-Akram7/lendlog/pull/22) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
-6. 🎉 Merged PR [#21](https://github.com/Ahmad-Akram7/lendlog/pull/21) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
-7. 💪 Opened PR [#21](https://github.com/Ahmad-Akram7/lendlog/pull/21) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
-8. 🎉 Merged PR [#4](https://github.com/Ahmad-Akram7/todovisor/pull/4) in [Ahmad-Akram7/todovisor](https://github.com/Ahmad-Akram7/todovisor)
-9. 💪 Opened PR [#4](https://github.com/Ahmad-Akram7/todovisor/pull/4) in [Ahmad-Akram7/todovisor](https://github.com/Ahmad-Akram7/todovisor)
-10. 🎉 Merged PR [#3](https://github.com/Ahmad-Akram7/todovisor/pull/3) in [Ahmad-Akram7/todovisor](https://github.com/Ahmad-Akram7/todovisor)
+1. 🎉 Merged PR [#19](https://github.com/Ahmad-Akram7/FINANCE-TRACKER/pull/19) in [Ahmad-Akram7/FINANCE-TRACKER](https://github.com/Ahmad-Akram7/FINANCE-TRACKER)
+2. 💪 Opened PR [#19](https://github.com/Ahmad-Akram7/FINANCE-TRACKER/pull/19) in [Ahmad-Akram7/FINANCE-TRACKER](https://github.com/Ahmad-Akram7/FINANCE-TRACKER)
+3. 🎉 Merged PR [#23](https://github.com/Ahmad-Akram7/lendlog/pull/23) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+4. 💪 Opened PR [#23](https://github.com/Ahmad-Akram7/lendlog/pull/23) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+5. 🎉 Merged PR [#22](https://github.com/Ahmad-Akram7/lendlog/pull/22) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+6. 🚀 Published release [TodoVisor 2.15](https://github.com/Ahmad-Akram7/todovisor/releases/tag/v2.15) in [Ahmad-Akram7/todovisor](https://github.com/Ahmad-Akram7/todovisor)
+7. 💪 Opened PR [#22](https://github.com/Ahmad-Akram7/lendlog/pull/22) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+8. 🎉 Merged PR [#21](https://github.com/Ahmad-Akram7/lendlog/pull/21) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+9. 💪 Opened PR [#21](https://github.com/Ahmad-Akram7/lendlog/pull/21) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+10. 🎉 Merged PR [#4](https://github.com/Ahmad-Akram7/todovisor/pull/4) in [Ahmad-Akram7/todovisor](https://github.com/Ahmad-Akram7/todovisor)
 <!--END_SECTION:activity-->
 
 ## Areas I work in
