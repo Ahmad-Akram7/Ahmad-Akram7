@@ -7,11 +7,11 @@ I build and document small tools that help me investigate engineering problems, 
 ## Recent GitHub activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7887076461) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
-2. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7886329486) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
-3. 🎉 Merged PR [#2](https://github.com/Ahmad-Akram7/GhostRecon/pull/2) in [Ahmad-Akram7/GhostRecon](https://github.com/Ahmad-Akram7/GhostRecon)
-4. 💪 Opened PR [#2](https://github.com/Ahmad-Akram7/GhostRecon/pull/2) in [Ahmad-Akram7/GhostRecon](https://github.com/Ahmad-Akram7/GhostRecon)
-5. 🎉 Merged PR [#25](https://github.com/Ahmad-Akram7/lendlog/pull/25) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
+1. 💪 Opened PR [#79](https://github.com/nkarasiak/qgis-mcp/pull/79) in [nkarasiak/qgis-mcp](https://github.com/nkarasiak/qgis-mcp)
+2. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7887076461) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
+3. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7886329486) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
+4. 🎉 Merged PR [#2](https://github.com/Ahmad-Akram7/GhostRecon/pull/2) in [Ahmad-Akram7/GhostRecon](https://github.com/Ahmad-Akram7/GhostRecon)
+5. 💪 Opened PR [#2](https://github.com/Ahmad-Akram7/GhostRecon/pull/2) in [Ahmad-Akram7/GhostRecon](https://github.com/Ahmad-Akram7/GhostRecon)
 6. 💪 Opened PR [#25](https://github.com/Ahmad-Akram7/lendlog/pull/25) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
 7. 🎉 Merged PR [#24](https://github.com/Ahmad-Akram7/lendlog/pull/24) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
 8. 💪 Opened PR [#24](https://github.com/Ahmad-Akram7/lendlog/pull/24) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
