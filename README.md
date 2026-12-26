@@ -70,6 +70,13 @@ Most of my GitHub work comes from projects, coursework, and research experiments
 ## Recent activity
 
 <!--START_SECTION:activity-->
+1. 💪 Opened PR [#702](https://github.com/supabase/agent-skills/pull/702) in [supabase/agent-skills](https://github.com/supabase/agent-skills)
+2. ❗ Opened issue [#1174](https://github.com/opengeos/geoai/issues/1174) in [opengeos/geoai](https://github.com/opengeos/geoai)
+3. 💪 Opened PR [#79](https://github.com/nkarasiak/qgis-mcp/pull/79) in [nkarasiak/qgis-mcp](https://github.com/nkarasiak/qgis-mcp)
+4. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7887076461) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
+5. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7886329486) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
+6. 🎉 Merged PR [#2](https://github.com/Ahmad-Akram7/GhostRecon/pull/2) in [Ahmad-Akram7/GhostRecon](https://github.com/Ahmad-Akram7/GhostRecon)
+7. 💪 Opened PR [#2](https://github.com/Ahmad-Akram7/GhostRecon/pull/2) in [Ahmad-Akram7/GhostRecon](https://github.com/Ahmad-Akram7/GhostRecon)
 <!--END_SECTION:activity-->
 
 ## Tools I use
