@@ -67,6 +67,11 @@ Most of my GitHub work comes from projects, coursework, and research experiments
 - Reported an **ESRGAN NoData resampling bug** in [opengeos/geoai#1174](https://github.com/opengeos/geoai/issues/1174). The maintainer addressed it in [PR #1175](https://github.com/opengeos/geoai/pull/1175), which included regression tests.
 - Contributing to geospatial tooling and exploring ways to make engineering workflows easier to reproduce.
 
+## Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
 ## Tools I use
 
 <p>
