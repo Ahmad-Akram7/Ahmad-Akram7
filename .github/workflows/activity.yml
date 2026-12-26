@@ -1,6 +1,10 @@
 name: Update README Activity
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/activity.yml"
   workflow_dispatch:
   schedule:
     - cron: '*/30 * * * *' # run every 30 minutes
