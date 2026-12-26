@@ -1,56 +1,102 @@
-# Ahmad Akram
+<!-- Profile README for Ahmad-Akram7 -->
 
-Civil engineering student at the University of Engineering and Technology, Taxila, exploring the overlap between infrastructure, geospatial analysis, and software.
+<div align="center">
 
-I build and document small tools that help me investigate engineering problems, test workflows, and make technical work easier to reproduce. My current interests include GIS, climate risk, engineering automation, and BIM-based construction planning.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B5D,100:16A6A3&height=190&section=header&text=Ahmad%20Akram&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Civil%20Engineering%20%7C%20Geospatial%20Analysis%20%7C%20Engineering%20Software&descAlignY=60&descSize=15" width="100%" alt="Ahmad Akram profile banner" />
 
-## Recent GitHub activity
+  <a href="https://github.com/Ahmad-Akram7">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=42D6C5&center=true&vCenter=true&width=650&lines=Civil+Engineering+student+at+UET+Taxila;Building+with+GIS%2C+remote+sensing+%26+code;Interested+in+climate+and+infrastructure+risk;Learning+by+building+and+documenting" alt="Profile introduction" />
+  </a>
 
-<!--START_SECTION:activity-->
-1. 💪 Opened PR [#79](https://github.com/nkarasiak/qgis-mcp/pull/79) in [nkarasiak/qgis-mcp](https://github.com/nkarasiak/qgis-mcp)
-2. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7887076461) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
-3. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7886329486) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
-4. 🎉 Merged PR [#2](https://github.com/Ahmad-Akram7/GhostRecon/pull/2) in [Ahmad-Akram7/GhostRecon](https://github.com/Ahmad-Akram7/GhostRecon)
-5. 💪 Opened PR [#2](https://github.com/Ahmad-Akram7/GhostRecon/pull/2) in [Ahmad-Akram7/GhostRecon](https://github.com/Ahmad-Akram7/GhostRecon)
-6. 💪 Opened PR [#25](https://github.com/Ahmad-Akram7/lendlog/pull/25) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
-7. 🎉 Merged PR [#24](https://github.com/Ahmad-Akram7/lendlog/pull/24) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
-8. 💪 Opened PR [#24](https://github.com/Ahmad-Akram7/lendlog/pull/24) in [Ahmad-Akram7/lendlog](https://github.com/Ahmad-Akram7/lendlog)
-9. 🎉 Merged PR [#21](https://github.com/Ahmad-Akram7/FINANCE-TRACKER/pull/21) in [Ahmad-Akram7/FINANCE-TRACKER](https://github.com/Ahmad-Akram7/FINANCE-TRACKER)
-10. 💪 Opened PR [#21](https://github.com/Ahmad-Akram7/FINANCE-TRACKER/pull/21) in [Ahmad-Akram7/FINANCE-TRACKER](https://github.com/Ahmad-Akram7/FINANCE-TRACKER)
-<!--END_SECTION:activity-->
+  <p>
+    <a href="https://ahmad-akram7.github.io/Ahmad-Akram7/"><img src="https://img.shields.io/badge/Portfolio-Visit-16A6A3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://linkedin.com/in/ahmadd-akram"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:muhammadakram7406@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
 
-## Areas I work in
+  <img src="https://komarev.com/ghpvc/?username=Ahmad-Akram7&style=flat&color=16A6A3&label=PROFILE+VIEWS" alt="Profile views" />
 
-- **Civil engineering:** design and analysis workflows, construction planning, and geotechnical concepts.
-- **GIS and spatial analysis:** QGIS, geospatial data preparation, mapping, and exploratory remote-sensing work.
-- **Software and automation:** Python, Bash, Linux, Git, and small tools that reduce repetitive work.
-- **Research:** careful documentation of methods, assumptions, limitations, and reproducibility.
+</div>
 
-## Selected repositories
+---
 
-| Project | What it explores |
-| --- | --- |
-| [Climate Risk Portfolio Assessor](https://github.com/Ahmad-Akram7/climate-risk-portfolio-assessor) | Local-first workflows for asset-level climate risk assessment. Some loss functions remain experimental and are labelled accordingly. |
-| [Finance Tracker](https://github.com/Ahmad-Akram7/FINANCE-TRACKER) | A personal finance app with transaction, budget, savings, and shared-expense workflows. |
-| [Simulink Soil Classification](https://github.com/Ahmad-Akram7/Simulink-Soil-Classification) | Educational models for USCS and AASHTO soil classification. |
+## About
 
-For other work, browse [all repositories](https://github.com/Ahmad-Akram7?tab=repositories) or visit the [portfolio website](https://ahmad-akram7.github.io/Ahmad-Akram7/).
+I'm a civil engineering student at the **University of Engineering and Technology, Taxila**. I work across civil engineering, GIS, remote sensing, and software, with a particular interest in how geospatial methods can help assess infrastructure and environmental risk.
 
-## How I approach projects
+Most of my GitHub work comes from projects, coursework, and research experiments. I try to keep the methods, assumptions, and limitations visible so someone else can follow what I did.
 
-I start by defining the problem and the inputs, then make the workflow inspectable. I try to separate verified results from assumptions and experimental features, and I document what still needs testing. The aim is to leave a project that another person can understand and run, not just a screenshot of a result.
+- Studying civil engineering at UET Taxila, Pakistan.
+- Exploring **GIS, remote sensing, hydrology, flood risk, and climate resilience**.
+- Building engineering and geospatial tools with **Python, QGIS, and Rust**.
+- Interested in practical engineering workflows, reproducible research, and open source.
 
-## Tools
+## Featured work
 
-**Engineering:** AutoCAD, Revit/BIM, Primavera P6, PlanSwift, ETABS  
-**GIS and analysis:** QGIS, spatial data processing, remote sensing workflows  
-**Development:** Python, Bash, HTML/CSS, Git/GitHub, Linux
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌍 Geospatial Risk Assessment Platform</h3>
+      <p>A developing platform for geospatial hazard coverage and asset-level risk assessment. The project distinguishes observed data, modelled outputs, and assumptions, with experimental loss calculations clearly labelled.</p>
+      <a href="https://github.com/Ahmad-Akram7/geospatial-risk-assessment-platform">Repository</a>
+      ·
+      <a href="https://geospatial-risk-assessment-platform.onrender.com/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛰️ Paris LST Hotspot Sensitivity</h3>
+      <p>A Landsat 9 and QGIS study examining how neighbourhood distance and observation coverage affect land-surface-temperature hotspot delineation in Paris.</p>
+      <a href="https://github.com/Ahmad-Akram7/paris-lst-hotspot-sensitivity">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌧️ Climate Migration Risk in Pakistan</h3>
+      <p>District-level research using a composite index of climate hazard, exposure, and vulnerability to examine spatial patterns of climate migration risk.</p>
+      <a href="https://github.com/Ahmad-Akram7/cmri-pakistan">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛣️ Gujranwala–Sialkot Highway Design</h3>
+      <p>A flexible pavement design project involving traffic loading, ESAL calculations, and layered pavement analysis using established engineering methods.</p>
+      <a href="https://github.com/Ahmad-Akram7/gujranwala-sialkot-highway-design">Repository</a>
+    </td>
+  </tr>
+</table>
 
-This list reflects tools I have worked with or am learning; it is not a claim of equal proficiency across every tool.
+## Open-source
 
-## Connect
+- Reported an **ESRGAN NoData resampling bug** in [opengeos/geoai#1174](https://github.com/opengeos/geoai/issues/1174). The maintainer addressed it in [PR #1175](https://github.com/opengeos/geoai/pull/1175), which included regression tests.
+- Contributing to geospatial tooling and exploring ways to make engineering workflows easier to reproduce.
 
-- [GitHub](https://github.com/Ahmad-Akram7)
-- [Repositories](https://github.com/Ahmad-Akram7?tab=repositories)
+## Tools I use
 
-I’m open to relevant research, internship, and open-source collaborations in engineering, GIS, and software.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,html,css" alt="Development tools" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" alt="QGIS" />
+  <img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=flat-square&logo=esri&logoColor=white" alt="ArcGIS" />
+  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=flat-square&logo=autodesk&logoColor=white" alt="AutoCAD" />
+  <img src="https://img.shields.io/badge/Revit-186BBA?style=flat-square&logo=autodesk&logoColor=white" alt="Revit" />
+  <img src="https://img.shields.io/badge/Civil_3D-186BBA?style=flat-square&logo=autodesk&logoColor=white" alt="Civil 3D" />
+  <img src="https://img.shields.io/badge/Primavera_P6-245A8D?style=flat-square&logo=oracle&logoColor=white" alt="Primavera P6" />
+  <img src="https://img.shields.io/badge/ETABS-1B365D?style=flat-square&logoColor=white" alt="ETABS" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+</p>
+
+## GitHub
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahmad-Akram7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=42D6C5&icon_color=42D6C5&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmad-Akram7&layout=compact&hide_border=true&bg_color=0D1117&title_color=42D6C5&text_color=C9D1D9&langs_count=8" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Ahmad-Akram7&hide_border=true&background=0D1117&ring=42D6C5&fire=42D6C5&currStreakLabel=42D6C5&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Currently learning, building, testing, and improving one project at a time.</sub>
+</div>
