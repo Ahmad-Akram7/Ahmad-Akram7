@@ -5,13 +5,16 @@ on:
   schedule:
     - cron: '*/30 * * * *' # run every 30 minutes
 
+permissions:
+  contents: write
+
 jobs:
   update-readme:
     name: Update Profile README with Recent Activity
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: jamesgeorge007/github-activity-readme@master
+      - uses: jamesgeorge007/github-activity-readme@4aefbfa1c222d70537dc6a02f0519266aab2b1ea
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
