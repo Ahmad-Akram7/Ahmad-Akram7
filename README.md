@@ -70,13 +70,13 @@ Most of my GitHub work comes from projects, coursework, and research experiments
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#9947](https://github.com/reactos/reactos/pull/9947) in [reactos/reactos](https://github.com/reactos/reactos)
-2. 💪 Opened PR [#5](https://github.com/Ahmad-Akram7/todovisor/pull/5) in [Ahmad-Akram7/todovisor](https://github.com/Ahmad-Akram7/todovisor)
-3. 💪 Opened PR [#702](https://github.com/supabase/agent-skills/pull/702) in [supabase/agent-skills](https://github.com/supabase/agent-skills)
-4. ❗ Opened issue [#1174](https://github.com/opengeos/geoai/issues/1174) in [opengeos/geoai](https://github.com/opengeos/geoai)
-5. 💪 Opened PR [#79](https://github.com/nkarasiak/qgis-mcp/pull/79) in [nkarasiak/qgis-mcp](https://github.com/nkarasiak/qgis-mcp)
-6. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7887076461) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
-7. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7886329486) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
+1. 💪 Opened PR [#2272](https://github.com/openrattleorg/rattle/pull/2272) in [openrattleorg/rattle](https://github.com/openrattleorg/rattle)
+2. 💪 Opened PR [#9947](https://github.com/reactos/reactos/pull/9947) in [reactos/reactos](https://github.com/reactos/reactos)
+3. 💪 Opened PR [#5](https://github.com/Ahmad-Akram7/todovisor/pull/5) in [Ahmad-Akram7/todovisor](https://github.com/Ahmad-Akram7/todovisor)
+4. 💪 Opened PR [#702](https://github.com/supabase/agent-skills/pull/702) in [supabase/agent-skills](https://github.com/supabase/agent-skills)
+5. ❗ Opened issue [#1174](https://github.com/opengeos/geoai/issues/1174) in [opengeos/geoai](https://github.com/opengeos/geoai)
+6. 💪 Opened PR [#79](https://github.com/nkarasiak/qgis-mcp/pull/79) in [nkarasiak/qgis-mcp](https://github.com/nkarasiak/qgis-mcp)
+7. 🗣 Commented on [#798](https://github.com/wrong-nebula/sculta/issues/798#issuecomment-7887076461) in [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
 <!--END_SECTION:activity-->
 
 ## Tools I use
