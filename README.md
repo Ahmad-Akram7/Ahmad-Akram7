@@ -70,13 +70,13 @@ Most of my GitHub work comes from projects, coursework, and research experiments
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#4](https://github.com/Ahmad-Akram7/plandelta/pull/4) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-2. 🎉 Merged PR [#3](https://github.com/Ahmad-Akram7/plandelta/pull/3) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-3. 💪 Opened PR [#3](https://github.com/Ahmad-Akram7/plandelta/pull/3) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-4. 🎉 Merged PR [#2](https://github.com/Ahmad-Akram7/plandelta/pull/2) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-5. 💪 Opened PR [#2](https://github.com/Ahmad-Akram7/plandelta/pull/2) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-6. 🎉 Merged PR [#1](https://github.com/Ahmad-Akram7/plandelta/pull/1) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-7. 💪 Opened PR [#1](https://github.com/Ahmad-Akram7/plandelta/pull/1) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
+1. 🎉 Merged PR [#22](https://github.com/Ahmad-Akram7/plandelta/pull/22) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
+2. 💪 Opened PR [#22](https://github.com/Ahmad-Akram7/plandelta/pull/22) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
+3. 🎉 Merged PR [#21](https://github.com/Ahmad-Akram7/plandelta/pull/21) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
+4. 💪 Opened PR [#21](https://github.com/Ahmad-Akram7/plandelta/pull/21) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
+5. 🎉 Merged PR [#20](https://github.com/Ahmad-Akram7/plandelta/pull/20) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
+6. 🎉 Merged PR [#19](https://github.com/Ahmad-Akram7/plandelta/pull/19) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
+7. 🎉 Merged PR [#18](https://github.com/Ahmad-Akram7/plandelta/pull/18) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
 <!--END_SECTION:activity-->
 
 ## Tools I use
