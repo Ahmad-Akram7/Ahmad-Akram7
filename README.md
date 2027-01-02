@@ -71,12 +71,12 @@ Most of my GitHub work comes from projects, coursework, and research experiments
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#22](https://github.com/Ahmad-Akram7/plandelta/pull/22) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-2. 💪 Opened PR [#22](https://github.com/Ahmad-Akram7/plandelta/pull/22) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-3. 🎉 Merged PR [#21](https://github.com/Ahmad-Akram7/plandelta/pull/21) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-4. 💪 Opened PR [#21](https://github.com/Ahmad-Akram7/plandelta/pull/21) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-5. 🎉 Merged PR [#20](https://github.com/Ahmad-Akram7/plandelta/pull/20) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
-6. 🎉 Merged PR [#19](https://github.com/Ahmad-Akram7/plandelta/pull/19) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
+1. 💪 Opened PR [#9475](https://github.com/openrattleorg/rattle/pull/9475) in [openrattleorg/rattle](https://github.com/openrattleorg/rattle)
+2. 🗣 Commented on [#98](https://github.com/openrattleorg/rattle/issues/98#issuecomment-8300157160) in [openrattleorg/rattle](https://github.com/openrattleorg/rattle)
+3. 🗣 Commented on [#4127](https://github.com/openrattleorg/rattle/issues/4127#issuecomment-8299980361) in [openrattleorg/rattle](https://github.com/openrattleorg/rattle)
+4. 💪 Opened PR [#9473](https://github.com/openrattleorg/rattle/pull/9473) in [openrattleorg/rattle](https://github.com/openrattleorg/rattle)
+5. ❌ Closed PR [#1](https://github.com/Ahmad-Akram7/rattle/pull/1) in [Ahmad-Akram7/rattle](https://github.com/Ahmad-Akram7/rattle)
+6. 💪 Opened PR [#2340](https://github.com/supabase/supabase-py/pull/2340) in [supabase/supabase-py](https://github.com/supabase/supabase-py)
 7. 🎉 Merged PR [#18](https://github.com/Ahmad-Akram7/plandelta/pull/18) in [Ahmad-Akram7/plandelta](https://github.com/Ahmad-Akram7/plandelta)
 <!--END_SECTION:activity-->
 
