@@ -64,6 +64,7 @@ Most of my GitHub work comes from projects, coursework, and research experiments
 
 ## Open-source
 
+- Opened [supabase/supabase-py#2340](https://github.com/supabase/supabase-py/pull/2340), fixing a bug where `ClientOptions.replace()` silently reset a custom Functions client timeout back to its default.
 - Reported an **ESRGAN NoData resampling bug** in [opengeos/geoai#1174](https://github.com/opengeos/geoai/issues/1174). The maintainer addressed it in [PR #1175](https://github.com/opengeos/geoai/pull/1175), which included regression tests.
 - Contributing to geospatial tooling and exploring ways to make engineering workflows easier to reproduce.
 
